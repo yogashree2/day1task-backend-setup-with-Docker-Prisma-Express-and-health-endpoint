@@ -1,44 +1,24 @@
 {
   "compilerOptions": {
-    // Environment Settings
-    "module": "nodenext",
-    "moduleResolution": "nodenext",
-    "target": "esnext",
-    "lib": ["esnext"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2020",
+    "lib": ["ES2020"],
     "types": ["node"],
 
-    // Path Mapping
-    // "baseUrl": ".",
-    "paths": {
-      "@db": ["./generated/prisma"],
-      "@db/*": ["./generated/prisma/*"]
-    },
-
-    // Output & Metadata
     "sourceMap": true,
     "declaration": true,
     "declarationMap": true,
     "skipLibCheck": true,
 
-    // Stricter Typechecking Options
     "strict": true,
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
     "isolatedModules": true,
 
-    // Style & Interop
-    "jsx": "react-jsx",
-    "verbatimModuleSyntax": true,
-    "moduleDetection": "force",
-    "noUncheckedSideEffectImports": true,
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true
   },
-  "include": [
-    "src/**/*",
-    "generated/**/*"
-  ],
-  "exclude": [
-    "node_modules"
-  ]
+  "include": ["src/**/*", "generated/**/*"],
+  "exclude": ["node_modules"]
 }
